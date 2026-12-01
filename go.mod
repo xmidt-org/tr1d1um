@@ -20,7 +20,7 @@ require (
 	github.com/xmidt-org/arrange v0.5.11
 	github.com/xmidt-org/bascule v1.8.4
 	github.com/xmidt-org/candlelight v0.4.2
-	github.com/xmidt-org/clortho v0.5.3
+	github.com/xmidt-org/clortho v0.5.4
 	github.com/xmidt-org/httpaux v0.4.7
 	github.com/xmidt-org/retry v0.0.9
 	github.com/xmidt-org/sallust v0.2.10
@@ -67,7 +67,7 @@ require (
 	github.com/subosito/gotenv v1.6.0 // indirect
 	github.com/tinylib/msgp v1.6.5 // indirect
 	github.com/xmidt-org/chronon v0.1.15 // indirect
-	github.com/xmidt-org/eventor v1.0.51 // indirect
+	github.com/xmidt-org/eventor v1.0.52 // indirect
 	github.com/xmidt-org/urlegit v0.1.32 // indirect
 	go.opentelemetry.io/auto/sdk v1.2.1 // indirect
 	go.opentelemetry.io/otel v1.47.0 // indirect
