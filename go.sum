@@ -103,8 +103,8 @@ github.com/xmidt-org/httpaux v0.4.7 h1:NLmppVbjdZJ90MdtmMZcu05xour4UhsziL+UHJMjC
 github.com/xmidt-org/httpaux v0.4.7/go.mod h1:t+5YuVNn1vWYVVS30MbdprFEkSL+wWCrJWti+7LP+ls=
 github.com/xmidt-org/retry v0.0.9 h1:w/wsmZjoi1lkT5Dks/k1uuApQIA68Z00h9jQeqDfIv0=
 github.com/xmidt-org/retry v0.0.9/go.mod h1:oGAxU4FN/EKp4eGhuiwmIRARo6ItURCneMuyJoR1Tm0=
-github.com/xmidt-org/sallust v0.2.10 h1:q5RR3zZ22+FHIGGLNTlARdSqGKYVIQeWL320NybHhxk=
-github.com/xmidt-org/sallust v0.2.10/go.mod h1:SWs5tDl0oyi1bBgvVU8ucxaR1qjPO66ecyLW8/cAzUk=
+github.com/xmidt-org/sallust v0.2.11 h1:xd/mFw4ASCpRuwQPHyN2K3phfkACMUeNg0i2I9+koAA=
+github.com/xmidt-org/sallust v0.2.11/go.mod h1:SWs5tDl0oyi1bBgvVU8ucxaR1qjPO66ecyLW8/cAzUk=
 github.com/xmidt-org/tokenrate v0.1.0 h1:DhXaQZVv+hnIUUB9yS2vvGrT/DlOWHU5+iCl6QHSdtQ=
 github.com/xmidt-org/tokenrate v0.1.0/go.mod h1:2PQhKzmt1Wr0WHdhIs8DdpOQu4VnBkhe5P/FowPQaWk=
 github.com/xmidt-org/touchstone v0.1.9 h1:4ziNLcZxmxeVtCtiXhFX2gBovzrPMFyrykvpBJn8OUw=
