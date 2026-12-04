@@ -91,8 +91,8 @@ github.com/xmidt-org/arrange v0.5.12 h1:gkMOO6KPbLgmeguawnM9HAur8SsIO4pia+5gZnmN
 github.com/xmidt-org/arrange v0.5.12/go.mod h1:zzwq31pHeUBocqUCu+91QNNnhJK2CoEVGhlQFsbouO0=
 github.com/xmidt-org/bascule v1.8.4 h1:YfDZ1yssSgpUG+S1D3ONflTpvzDrT3CaIi+IYiFDgAE=
 github.com/xmidt-org/bascule v1.8.4/go.mod h1:1HKUXT1W6qRs5lmkUnNUvZ8XXRZQ1BaCbqEkvHHDZpk=
-github.com/xmidt-org/candlelight v0.4.2 h1:MsvITBvPUA7T0TNrYsX6gEUFc7Cq+kbRwkO6J1BRmdY=
-github.com/xmidt-org/candlelight v0.4.2/go.mod h1:34U8aDDMxDUrcF+BlY6cmtw5WUq3PsTUv6Q0r5rV6vE=
+github.com/xmidt-org/candlelight v0.4.3 h1:ZxXsCywe9D++EiKaVu7dDjftM3qXq6sHqKtiBn7cXkg=
+github.com/xmidt-org/candlelight v0.4.3/go.mod h1:34U8aDDMxDUrcF+BlY6cmtw5WUq3PsTUv6Q0r5rV6vE=
 github.com/xmidt-org/chronon v0.1.15 h1:S+NbNO1WeFy+39T8bTrrX+7p9fKwzenejAvJaqbkOIo=
 github.com/xmidt-org/chronon v0.1.15/go.mod h1:EvhpdKGQtWk1Q4lKy8ymDa0oVoqa931Be7sc7Uf0Jek=
 github.com/xmidt-org/clortho v0.5.4 h1:RiI1bImO9oJZhYjth/EHmpF6s3hcj+9p+K9O4stPVtw=
