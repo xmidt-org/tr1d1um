@@ -85,8 +85,8 @@ github.com/subosito/gotenv v1.6.0 h1:9NlTDc1FTs4qu0DDq7AEtTPNw6SVm7uBMsUCUjABIf8
 github.com/subosito/gotenv v1.6.0/go.mod h1:Dk4QP5c2W3ibzajGcXpNraDfq2IrhjMIvMSWPKKo0FU=
 github.com/tinylib/msgp v1.6.5 h1:iAH6XTP7BpzErjBZlujJQXxA+GmRi2YWs6M4KdLtNbE=
 github.com/tinylib/msgp v1.6.5/go.mod h1:RSp0LW9oSxFut3KzESt5Voq4GVWyS+PSulT77roAqEA=
-github.com/xmidt-org/ancla v0.7.1 h1:qIE8XiLUYJYdmYmwoIXY3HN3RqSo0bBTiEnHMVoMP+Y=
-github.com/xmidt-org/ancla v0.7.1/go.mod h1:tACDnJ4l5yEZXsKGxR6vuVeiZcLaGXq7drVuJhDvibA=
+github.com/xmidt-org/ancla v0.7.3 h1:B713ZmVFCHIdhatYUkibCDU4SDdpDLmvvBYSRsLDv7k=
+github.com/xmidt-org/ancla v0.7.3/go.mod h1:H2aBMa4ZjUmx3VnEwTwAQ9tujBbdYbSmEELln8Uuf4E=
 github.com/xmidt-org/arrange v0.5.12 h1:gkMOO6KPbLgmeguawnM9HAur8SsIO4pia+5gZnmNlhc=
 github.com/xmidt-org/arrange v0.5.12/go.mod h1:zzwq31pHeUBocqUCu+91QNNnhJK2CoEVGhlQFsbouO0=
 github.com/xmidt-org/bascule v1.8.4 h1:YfDZ1yssSgpUG+S1D3ONflTpvzDrT3CaIi+IYiFDgAE=
