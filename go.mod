@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rdkcentral/tr1d1um instead.
 module github.com/xmidt-org/tr1d1um
 
 go 1.27.3
