@@ -21,7 +21,7 @@ require (
 	github.com/xmidt-org/arrange v0.5.12
 	github.com/xmidt-org/bascule v1.8.4
 	github.com/xmidt-org/candlelight v0.4.2
-	github.com/xmidt-org/clortho v0.5.4
+	github.com/xmidt-org/clortho v0.5.5
 	github.com/xmidt-org/httpaux v0.4.7
 	github.com/xmidt-org/retry v0.0.9
 	github.com/xmidt-org/sallust v0.2.10
